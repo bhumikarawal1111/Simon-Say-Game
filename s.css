@@ -1,0 +1,40 @@
+.btn{
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 25px;
+    margin: 2.5rem;
+}
+.container{
+    display: flex;
+    justify-content: center;
+}
+.green{
+    background-color: aquamarine;
+}
+.pink{
+    background-color: fuchsia;
+}
+.red{
+    background-color: crimson;
+}
+.yellow{
+    background-color: gold;
+}
+body{
+    text-align: center;
+}
+.gameflash{
+    background-color: white;
+}
+.userflash{
+    background-color: gray;
+}
+li ul{
+    text-align: center;
+}
+.score{
+    width: 500px;
+    border: 10px solid black;
+    margin: auto;
+}
